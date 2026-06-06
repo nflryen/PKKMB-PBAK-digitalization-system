@@ -11,4 +11,8 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('/me', function (\Illuminate\Http\Request $request) {
         return $request->user();
     });
+
+    // Rute untuk Panitia (Scanner)
+    Route::post('/scanner/presensi', [\App\Http\Controllers\ScannerController::class, 'presensi']);
+    Route::post('/scanner/kelola-poin', [\App\Http\Controllers\ScannerController::class, 'kelolaPoin']);
 });

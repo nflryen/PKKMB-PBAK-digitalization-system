@@ -21,6 +21,7 @@ return new class extends Migration
             $table->string('qr_token')->unique(); // Token untuk barcode
             $table->integer('poin_disiplin')->default(100);
             $table->integer('poin_keaktifan')->default(0);
+            $table->integer('poin_penugasan')->default(0);
             $table->timestamps();
         });
     }
